@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#122638">
+  <title>نورستان | ماجراجویی در شهر نور</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <main id="game-root" aria-label="بازی نورستان">
+    <div id="loading" class="loading">
+      <div class="loading-mark">✦</div>
+      <div class="loading-title">نورستان</div>
+      <div class="loading-sub">در حال آماده‌سازی جهان...</div>
+      <div class="loading-track"><span></span></div>
+    </div>
+
+    <header class="hud">
+      <div class="brand"><span class="brand-star">✦</span><span data-i18n="brand">نورستان</span></div>
+      <div class="quest-pill">
+        <span class="quest-icon">◇</span>
+        <span data-i18n="quest">قطعات نور</span>
+        <strong id="shard-count">۰ / ۳</strong>
+      </div>
+      <div class="hud-actions">
+        <button id="sound-toggle" class="icon-btn" aria-label="صدا">♫</button>
+        <button id="language-toggle" class="language-btn">EN</button>
+        <button id="pause-toggle" class="icon-btn" aria-label="توقف">Ⅱ</button>
+      </div>
+    </header>
+
+    <section class="mission-card">
+      <div class="mission-kicker" data-i18n="chapter">فصل اول · شهر نور</div>
+      <h1 data-i18n="missionTitle">راز سه قطعه نور</h1>
+      <p data-i18n="missionDescription">سه قطعه نورانی را در محوطه پیدا کن تا دروازه دانایی بیدار شود.</p>
+      <div class="mission-progress"><span id="progress-bar"></span></div>
+    </section>
+
+    <div class="interaction-tip" id="interaction-tip" data-i18n="tip">به قطعات نور نزدیک شو تا آن‌ها را جمع کنی</div>
+
+    <section class="mobile-controls" aria-label="کنترل بازی">
+      <div class="joystick-wrap">
+        <div id="joystick" class="joystick">
+          <div id="joystick-knob" class="joystick-knob"></div>
+        </div>
+      </div>
+      <div class="action-controls">
+        <button id="jump-button" class="action-button jump-button"><span>↑</span><small data-i18n="jump">پرش</small></button>
+        <button id="run-button" class="action-button run-button"><span>»</span><small data-i18n="run">دویدن</small></button>
+      </div>
+    </section>
+
+    <div id="toast" class="toast" role="status"></div>
+
+    <section id="pause-screen" class="overlay hidden">
+      <div class="dialog">
+        <div class="dialog-symbol">Ⅱ</div>
+        <h2 data-i18n="paused">بازی متوقف شد</h2>
+        <p data-i18n="pauseText">هر وقت آماده بودی، ماجراجویی را ادامه بده.</p>
+        <button id="resume-button" class="primary-button" data-i18n="resume">ادامه بازی</button>
+      </div>
+    </section>
+
+    <section id="complete-screen" class="overlay hidden">
+      <div class="dialog complete-dialog">
+        <div class="dialog-symbol">✧</div>
+        <div class="dialog-kicker" data-i18n="chapterComplete">مأموریت کامل شد</div>
+        <h2 data-i18n="completeTitle">دروازه دانایی بیدار شد!</h2>
+        <p data-i18n="completeText">تو نخستین راز نورستان را کشف کردی. سرزمین‌های تازه در انتظار تو هستند.</p>
+        <div class="reward">✦ <strong>+۱۰۰</strong> <span data-i18n="points">امتیاز اکتشاف</span></div>
+        <button id="restart-button" class="primary-button" data-i18n="playAgain">تکرار مرحله</button>
+      </div>
+    </section>
+
+    <footer class="footer-hint"><span>NOORISTAN</span><span data-i18n="footer">یک جهان، هزار راز</span></footer>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

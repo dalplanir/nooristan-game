@@ -1,0 +1,17 @@
+{
+  "name": "nooristan-game",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nooristan 3D adventure prototype",
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
